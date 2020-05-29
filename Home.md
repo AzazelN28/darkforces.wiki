@@ -19,12 +19,12 @@ web technologies like WebGL, WebAudio, WebRTC, etc.
 
 ## More info
 
-- [Levels](Levels.md)
-- [Weapons](Weapons.md)
-- [Items](Items.md)
-- [SpecialItems](SpecialItems.md)
-- [Enemies](Enemies.md)
-- [Logics](Logics.md)
+- [Levels](Levels)
+- [Weapons](Weapons)
+- [Items](Items)
+- [SpecialItems](SpecialItems)
+- [Enemies](Enemies)
+- [Logics](Logics)
 
-- [File Formats](Formats.md)
+- [File Formats](Formats)
 
