@@ -40,7 +40,7 @@ Level filename: TESTBASE.LEV
 
 Level filename: GROMAS.LEV
 
-NOTE: First encounter with the Dark Trooper Phase 1
+> NOTE: First encounter with the Dark Trooper Phase 1
 
 | Objectives |
 |------------|
@@ -85,6 +85,8 @@ Level filename: NARSHADA.LEV
 
 Level filename: JABSHIP.LEV
 
+> NOTE: Removes equipment
+
 | Objectives |
 |------------|
 | Find your gear
@@ -95,7 +97,7 @@ Level filename: JABSHIP.LEV
 
 Level filename: IMPCITY.LEV
 
-NOTE: In this level we have the encounter with Boba Fett.
+> NOTE: Encounter with Boba Fett.
 
 | Objectives |
 |------------|
@@ -125,7 +127,7 @@ Level filename: EXECUTOR.LEV
 
 Level filename: ARC.LEV
 
-NOTE: First and only encounter with Dark Trooper Phase 3
+> NOTE: First and only encounter with Dark Trooper Phase 3
 
 | Objectives |
 |------------|
