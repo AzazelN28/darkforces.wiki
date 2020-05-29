@@ -1,19 +1,28 @@
 # Star Wars: Dark Forces - Enemies
 
+## Officers
+
+Shots: 1
+
 ## Stormtroopers
 
-
-## Officers
+Shots: 2
 
 ## Commandos
 
+Shots: 3
+
 ## Dianogas
 
-## Probes
+Shots: 6
 
-## Interrogation Droid
+## Probe Droids
+
+## Interrogation Droids
 
 ## Remotes
+
+Shots: 1
 
 ## Kell Dragons
 

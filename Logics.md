@@ -7,7 +7,7 @@ Logics are specified in \*.O files. These logics indicates how sprites and 3d ob
 | ANIM                      | Animates the entity
 | AUTOGUN                   | Imperial Repeater Gun
 | BARREL                    | Fuel Barrel
-| BATTERY                   | Battery 
+| BATTERY                   | Battery
 | BLUE                      | Blue key (Special Item)
 | BOBA\_FETT                | Boba Fett
 | BOSSK                     | Bossk
@@ -21,7 +21,7 @@ Logics are specified in \*.O files. These logics indicates how sprites and 3d ob
 | D\_TROOP2                 | Dark Trooper: Phase 2
 | D\_TROOP3                 | Dark Trooper: Phase 3
 | DT\_WEAPON                | Dark Trooper Weapon (Special Item)
-| ENERGY                    | Energy 
+| ENERGY                    | Energy
 | FUSION                    | Jeron Fusion Cutter
 | GENERATOR BOSSK           | Bossk Spawning point
 | GENERATOR COMMANDO        | Commando Spawning point
@@ -87,4 +87,47 @@ Logics are specified in \*.O files. These logics indicates how sprites and 3d ob
 | WELDER                    | Welder Arm
 | YELLOW                    | Yellow Key
 
-> NOTE: There is some confusion about this logics, because sometimes are referred as TYPEs and sometimes are referred as LOGICs.
+> NOTE: These values are confusing because sometimes are referred as TYPEs and sometimes are referred as LOGICs.
+
+# Sector flags
+
+0 Exterior
+3 Exterior Ceil Adj
+? Door
+? Crushing
+? No Smart Obj
+? Mag Seal
+? Pit
+? Exterior Floor Adj
+? Ice Floor
+? Low Damage
+? Smart Obj
+? Exploding Wall
+? No Walls
+? Secret
+? Snow Floor
+? High Damage
+? Safe Sector
+
+# Wall Flags
+
+? Mask Wall
+? Change WallLight
+? Scroll Top Tex
+? Scroll Sign
+? Sign Anchored
+? Show As Door
+? Player Walk Only
+? Illum Sign
+? Tex Anchored
+? Scroll Mid Tex
+? Hide On Map
+? Damage Wall
+? Always Walk
+? Cannot Shoot Thru
+? Horz Flip Texture
+? Wall Morphs
+? Scroll Bottom Tex
+? Show On Map
+? Show As Ledge
+? Solid Wall

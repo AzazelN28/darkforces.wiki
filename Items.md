@@ -2,12 +2,15 @@
 
 ## Medkit
 
-Heals the player
+Heals the player.
+
+Health: +50
 
 ## Shield
 
 Recharges player's shield
-Units: 20
+
+Shield: +20
 
 ## Battery
 
@@ -16,15 +19,26 @@ Recharges player's battery
 Battery is used by:
 - Headlamp
 - IR Goggles
+- Gas mask
+
+Battery: +?
+
+## Revive
+
+Recovers all health and shield.
+
+Health: =100
+Shield: =200
 
 ## Energy
 
-Units: 15
+Energy: +15
 
 ## Cells
 
-Units: 10
-Units: 50
+Units: 1
+
+Units: 5
 
 ## Mine
 
@@ -32,31 +46,28 @@ Units: 1
 
 ## Mines
 
-Units: 
-
-## Thermal Detonator
-
 Units: 1
 
+Units: 5
+
 ## Thermal Detonators
+
+Units: 1
 
 Units: 5
 
 ## Plasma
 
-Units: 
-
-## Missile
-
-Units:
+Units: 10
 
 ## Missiles
 
-Units: 
-
-## Shell 
-
-## Shells
+Units: 1
 
 Units: 5
 
+## Shell
+
+Units: 1
+
+Units: 5

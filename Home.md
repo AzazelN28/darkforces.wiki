@@ -1,8 +1,9 @@
 # Welcome to the web reimplementation of Star Wars: Dark Forces!
 
-[Items](Items.md)
-[SpecialItems](SpecialItems.md)
-[Enemies](Enemies.md)
+![Header](images/header.jpg)
 
-[File Formats](Formats.md)
-[Logics](Logics.md)
+- [Items](Items.md)
+- [SpecialItems](SpecialItems.md)
+- [Enemies](Enemies.md)
+- [File Formats](Formats.md)
+- [Logics](Logics.md)
