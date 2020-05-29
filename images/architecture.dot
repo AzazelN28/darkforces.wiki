@@ -1,0 +1,12 @@
+graph {
+
+    Input <- Keyboard
+    Input <- Gamepad
+    Input <- Mouse
+    Input <- Touch
+
+    Audio <- Sound
+    Audio <- Music
+
+    
+}
