@@ -91,43 +91,63 @@ Logics are specified in \*.O files. These logics indicates how sprites and 3d ob
 
 # Sector flags
 
-0 Exterior
-3 Exterior Ceil Adj
-? Door
-? Crushing
-? No Smart Obj
-? Mag Seal
-? Pit
-? Exterior Floor Adj
-? Ice Floor
-? Low Damage
-? Smart Obj
-? Exploding Wall
-? No Walls
-? Secret
-? Snow Floor
-? High Damage
-? Safe Sector
+| Mask    | Name                        | Description                                      |
+|---------|-----------------------------|--------------------------------------------------|
+| 0x00001 | Exterior                    | 
+| 0x00002 | Door                        | 
+| 0x00004 | Magnetic Seal               | TBD 
+| 0x00008 | Exterior ceiling adjacent   | 
+| 0x00010 | Ice Floor                   |
+| 0x00020 | Snow Floor                  |
+| 0x00040 | Exploding wall              |
+| 0x00080 | Pit                         |
+| 0x00100 | Exterior floor adjacent     |
+| 0x00200 | Crushing                    |
+| 0x00400 | No wall draw                |
+| 0x00800 | Low damage                  |
+| 0x01000 | High damage                 |
+| 0x02000 | No smart object             |
+| 0x04000 | Smart object                |
+| 0x08000 | Subsector                   |
+| 0x10000 | Safe sector                 |
+| 0x20000 | Rendered                    |
+| 0x40000 | Player                      |
+| 0x80000 | Secret                      | Secret sector
 
 # Wall Flags
 
-? Mask Wall
-? Change WallLight
-? Scroll Top Tex
-? Scroll Sign
-? Sign Anchored
-? Show As Door
-? Player Walk Only
-? Illum Sign
-? Tex Anchored
-? Scroll Mid Tex
-? Hide On Map
-? Damage Wall
-? Always Walk
-? Cannot Shoot Thru
-? Horz Flip Texture
-? Wall Morphs
-? Scroll Bottom Tex
-? Show On Map
-? Show As Ledge
-? Solid Wall
+## Wall Flags 1
+
+| Mask    | Name                      | Description
+|---------|---------------------------|------------------------------------------------------------------------------------
+| 0x00001 | Opaque middle texture     | Renders the middle texture even if it is a two-sided wall.
+| 0x00002 | Render sign               |
+| 0x00004 | Flip texture horizontally |
+| 0x00008 | Change wall light         |
+| 0x00010 | Texture anchored          | The texture doesn't move even if the sector floor or ceiling changes height
+| 0x00020 | Wall morphs               | 
+| 0x00040 | Scroll top texture        |
+| 0x00080 | Scroll middle texture     |
+| 0x00100 | Scroll bottom texture     |
+| 0x00200 | Scroll sign               |
+| 0x00400 | Hide on map               |
+| 0x00800 | Show normal on map        | If this is a two-sided wall, it is rendered as a normal wall.
+| 0x01000 | Sign anchored             |
+| 0x02000 | Damage wall               | This wall damages player
+| 0x04000 | Show as ledge on map      |
+| 0x08000 | Show as door on map       | Shows this wall as door (instead of two-sided wall)
+
+## Wall Flags 2
+
+Used internally?
+
+## Wall Flags 3
+
+| Mask | Name                 | Description |
+|------|----------------------|-------------|
+| 0x01 | Always walk          |
+| 0x02 | Solid wall           |
+| 0x04 | Player walk only     |
+| 0x08 | Cannot fire through  |
+
+> Some of this info was extracted from [LuciusDXL - The Force Engine](https://github.com/luciusDXL/TheForceEngine/blob/bb94cb17f16836ae4fd2de76255bd7c750af1b66/TheForceEngine/TFE_Asset/levelAsset.h)
